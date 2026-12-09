@@ -331,8 +331,8 @@ MaterialApp(
 ```
 
 `SupabaseAuthUILocalizations.localizationsDelegates` bundles the package
-delegate together with the `GlobalMaterialLocalizations`,
-`GlobalWidgetsLocalizations`, and `GlobalCupertinoLocalizations` delegates. If
+delegate together with `GlobalMaterialLocalizations.delegates` from
+`package:material_ui`, which also covers the Widgets and Cupertino delegates. If
 you already register your own delegates, add `SupabaseAuthUILocalizations.delegate`
 to your existing list instead.
 
