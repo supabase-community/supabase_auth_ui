@@ -3,6 +3,33 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 2026-12-09
+
+### Changes
+
+---
+
+Packages with breaking changes:
+
+ - [`supabase_auth_ui` - `v0.8.0`](#supabase_auth_ui---v080)
+
+Packages with other changes:
+
+ - There are no other changes in this release.
+
+---
+
+#### `supabase_auth_ui` - `v0.8.0`
+
+ - **BREAKING** **FEAT**: migrate to the standalone material_ui package ([#184](https://github.com/supabase-community/supabase_auth_ui/issues/184)).
+
+## 0.8.0
+
+> Note: This release has breaking changes.
+
+ - **BREAKING** **FEAT**: migrate to the standalone material_ui package ([#184](https://github.com/supabase-community/supabase_auth_ui/issues/184)).
+
+
 ## 2026-10-20
 
 ### Changes
