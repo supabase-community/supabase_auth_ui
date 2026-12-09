@@ -26,6 +26,16 @@
 
 ![Supabase Auth UI](https://raw.githubusercontent.com/supabase-community/supabase_auth_ui/main/screenshots/supabase_auth_ui.png 'Supabase Auth UI Sample')
 
+## Requirements
+
+The widgets are built on the standalone
+[`material_ui`](https://pub.dev/packages/material_ui) package and need
+Flutter 3.47 or newer. Import `package:material_ui/material_ui.dart` in your
+app instead of `package:flutter/material.dart`, so that the widgets pick up
+your `MaterialApp`, theme and localizations. See the
+[migration guide](https://docs.flutter.dev/release/breaking-changes/material-ui-and-cupertino-ui)
+for details.
+
 ## Email Auth
 
 Use a `SupaEmailAuth` widget to create an email and password signin/ signup form.
